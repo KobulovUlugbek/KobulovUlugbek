@@ -5,16 +5,30 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=23&duration=3500&pause=1000&center=true&vCenter=true&width=660&lines=Frontend+%26+Fullstack+Developer;React+%7C+TypeScript+%7C+Astro;WordPress+%7C+PHP+%7C+Django" alt="Frontend & Fullstack Developer – React, TypeScript, Astro, WordPress, PHP und Django" />
 </p>
 
-### 👨‍💻 Über mich
+### Freiberuflicher Webentwickler | WordPress, React & TypeScript
 
-Ich bin Frontend- und Fullstack-Entwickler mit Schwerpunkt auf **React, TypeScript, Astro und WordPress**. Ich entwickle moderne Webanwendungen und individuelle CMS-Lösungen – vom responsiven Interface über wiederverwendbare Komponenten bis zur Anbindung von APIs.
+Seit Oktober 2026 arbeite ich freiberuflich und unterstütze Unternehmen und Agenturen bei der Entwicklung, Pflege und Optimierung von Websites und Webanwendungen.
 
-Mir sind verständlicher Code, eine durchdachte Struktur und ein gutes Nutzererlebnis wichtig. Ich arbeite gern an Lösungen, die im Alltag zuverlässig funktionieren und sich langfristig weiterentwickeln lassen.
+Ich übernehme sowohl kleinere, klar abgegrenzte Aufgaben als auch längerfristige Projektmitarbeit. Wichtig sind mir eine verständliche Kommunikation, ein sinnvoller technischer Ansatz und ein transparent vereinbarter Projektumfang.
 
-- **Frontend:** Komponentenbasierte Anwendungen, responsive Layouts und barrierearme Benutzeroberflächen
-- **WordPress & Backend:** Individuelle Themes und Plugins, PHP, REST-APIs sowie Python/Django
-- **Arbeitsweise:** Wartbarer Code, saubere Projektstruktur und ein Blick für UI/UX-Details
-- **Sprachen:** Deutsch, Englisch, Russisch und Usbekisch
+### Wobei ich unterstützen kann
+
+- **WordPress & PHP:** Updates, Wartung, individuelle Templates, Plugin- und Theme-Probleme, Formulare und Bugfixing
+- **Websites & Relaunches:** Neuaufbau, Umbau, responsive Oberflächen und CMS-Integration
+- **Technische Optimierung:** Ladezeiten, Core Web Vitals, technische SEO und Barrierefreiheit
+- **Frontend & Fullstack:** React, TypeScript, Astro, Angular, REST- und GraphQL-Schnittstellen
+
+Ich freue mich über Freelancer-Anfragen, Agenturpartnerschaften und langfristige Projekte. Für passende Remote-Festanstellungen bin ich ebenfalls offen.
+
+### Ausgewählte eigene Projekte
+
+| Projekt | Beschreibung |
+| --- | --- |
+| [Flowdesk Kanban](https://github.com/KobulovUlugbek/flowdesk-kanban) | Fullstack-Aufgabenboard mit React, TypeScript und Django REST |
+| [SignalDesk](https://github.com/KobulovUlugbek/SignalDesk) | Eigenes Softwareprojekt |
+| [TrailerFlix](https://github.com/KobulovUlugbek/TrailerFlix) | Webanwendungsprojekt |
+
+Weitere Arbeiten, meine berufliche Erfahrung und Kontaktmöglichkeiten findest du in meinem [Portfolio](https://ulugbek-kobulov.com).
 
 ### 🛠️ Tech-Stack
 
@@ -56,6 +70,8 @@ Mir sind verständlicher Code, eine durchdachte Struktur und ein gutes Nutzererl
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
 
 ### 🔗 Kontakt
+
+Du hast eine Website, die Unterstützung braucht, oder suchst einen Entwickler für dein Projekt? Schreib mir gerne an [contact@ulugbek-kobulov.com](mailto:contact@ulugbek-kobulov.com) oder über LinkedIn.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Website-111827?style=flat-square&logo=googlechrome&logoColor=white)](https://ulugbek-kobulov.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vernetzen-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ulugbek-kobulov-698196287/)
