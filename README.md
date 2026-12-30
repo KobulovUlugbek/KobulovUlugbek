@@ -25,7 +25,7 @@ Ich freue mich über Freelancer-Anfragen, Agenturpartnerschaften und langfristig
 | Projekt | Beschreibung |
 | --- | --- |
 | [Flowdesk Kanban](https://github.com/KobulovUlugbek/flowdesk-kanban) | Fullstack-Aufgabenboard mit React, TypeScript und Django REST |
-| [SignalDesk](https://github.com/KobulovUlugbek/SignalDesk) | Eigenes Softwareprojekt |
+| [SiteOps Control Center](https://github.com/KobulovUlugbek/siteops-control-center) · [Live-Demo](https://kobulovulugbek.github.io/siteops-control-center/) | KI-gestütztes Eigenprojekt: responsive Website- und Aufgabenverwaltung mit React, TypeScript, Astro, Node.js, SQLite, REST-API und automatisierten Tests; Demo mit fiktiven Daten |
 | [TrailerFlix](https://github.com/KobulovUlugbek/TrailerFlix) | Webanwendungsprojekt |
 
 Weitere Arbeiten, meine berufliche Erfahrung und Kontaktmöglichkeiten findest du in meinem [Portfolio](https://ulugbek-kobulov.com).
