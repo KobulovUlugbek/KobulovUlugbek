@@ -16,7 +16,7 @@ Ich übernehme sowohl kleinere, klar abgegrenzte Aufgaben als auch längerfristi
 - **WordPress & PHP:** Updates, Wartung, individuelle Templates, Plugin- und Theme-Probleme, Formulare und Bugfixing
 - **Websites & Relaunches:** Neuaufbau, Umbau, responsive Oberflächen und CMS-Integration
 - **Technische Optimierung:** Ladezeiten, Core Web Vitals, technische SEO und Barrierefreiheit
-- **Frontend & Fullstack:** React, TypeScript, Astro, Angular, REST- und GraphQL-Schnittstellen
+- **Frontend & Fullstack:** React, TypeScript, Next.js, Astro, Angular, REST- und GraphQL-Schnittstellen
 
 Ich freue mich über Freelancer-Anfragen, Agenturpartnerschaften und langfristige Projekte. Für passende Remote-Festanstellungen bin ich ebenfalls offen.
 
@@ -24,6 +24,7 @@ Ich freue mich über Freelancer-Anfragen, Agenturpartnerschaften und langfristig
 
 | Projekt | Beschreibung |
 | --- | --- |
+| [ClientBridge](https://github.com/KobulovUlugbek/clientbridge-portal) · [Live-Demo](https://kobulovulugbek.github.io/clientbridge-portal/) | KI-gestütztes B2B-Kundenportal: Next.js, React, TypeScript, PostgreSQL, REST-API, Rollen, Freigabeprozesse und automatisierte Browser-/Datenbanktests. Öffentliche Demo mit fiktiven Daten. |
 | [Flowdesk Kanban](https://github.com/KobulovUlugbek/flowdesk-kanban) | Fullstack-Aufgabenboard mit React, TypeScript und Django REST |
 | [SiteOps Control Center](https://github.com/KobulovUlugbek/siteops-control-center) · [Live-Demo](https://kobulovulugbek.github.io/siteops-control-center/) | KI-gestütztes Eigenprojekt: responsive Website- und Aufgabenverwaltung mit React, TypeScript, Astro, Node.js, SQLite, REST-API und automatisierten Tests; Demo mit fiktiven Daten |
 | [TrailerFlix](https://github.com/KobulovUlugbek/TrailerFlix) | Webanwendungsprojekt |
@@ -37,6 +38,7 @@ Weitere Arbeiten, meine berufliche Erfahrung und Kontaktmöglichkeiten findest d
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
@@ -57,6 +59,7 @@ Weitere Arbeiten, meine berufliche Erfahrung und Kontaktmöglichkeiten findest d
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-005571?style=flat-square)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
 ![JSON](https://img.shields.io/badge/JSON-000000?style=flat-square&logo=json&logoColor=white)
