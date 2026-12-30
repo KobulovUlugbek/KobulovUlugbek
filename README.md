@@ -25,6 +25,7 @@ Ich freue mich über Freelancer-Anfragen, Agenturpartnerschaften und langfristig
 | Projekt | Beschreibung |
 | --- | --- |
 | [ClientBridge](https://github.com/KobulovUlugbek/clientbridge-portal) · [Live-Demo](https://kobulovulugbek.github.io/clientbridge-portal/) | KI-gestütztes B2B-Kundenportal: Next.js, React, TypeScript, PostgreSQL, REST-API, Rollen, Freigabeprozesse und automatisierte Browser-/Datenbanktests. Öffentliche Demo mit fiktiven Daten. |
+| [Morrow Commerce](https://github.com/KobulovUlugbek/morrow-commerce) · [Live-Demo](https://kobulovulugbek.github.io/morrow-commerce/) | KI-gestützte E-Commerce-Referenz: React, TypeScript, REST-API, Node.js und SQLite. Interaktiver Shop, Warenkorb, Bestellprozesse und Admin-Simulation; fünf responsive Browser-Tests. Fiktive Produkte, keine echten Zahlungen. |
 | [Flowdesk Kanban](https://github.com/KobulovUlugbek/flowdesk-kanban) | Fullstack-Aufgabenboard mit React, TypeScript und Django REST |
 | [SiteOps Control Center](https://github.com/KobulovUlugbek/siteops-control-center) · [Live-Demo](https://kobulovulugbek.github.io/siteops-control-center/) | KI-gestütztes Eigenprojekt: responsive Website- und Aufgabenverwaltung mit React, TypeScript, Astro, Node.js, SQLite, REST-API und automatisierten Tests; Demo mit fiktiven Daten |
 | [TrailerFlix](https://github.com/KobulovUlugbek/TrailerFlix) | Webanwendungsprojekt |
